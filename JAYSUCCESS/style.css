@@ -1,0 +1,164 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.4s ease; /* Makes color swapping look smooth */
+}
+nav {
+    background-color: #020000;
+    color: whitesmoke;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+a{
+    color: grey;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+li {
+    color: grey;
+    cursor: pointer;
+    font-weight: bold;
+}
+a:hover{
+    color:whitesmoke
+}
+
+li:hover {
+    color: whitesmoke;
+}
+.search {
+    text-align: center;
+    padding: 40px 20px 20px 20px;
+}
+
+input {
+    width: 60%;
+    padding: 15px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: rgb(114, 6, 59);
+}
+.button-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+button {
+    background-color: rgb(114, 6, 59);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #93c7ff;
+    color: black;
+}
+.image {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.box1 {
+    background-color: white;
+    color: black;
+    border: 5px solid black;
+    width: 250px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.box1:hover {
+    background-color: black;
+    color: azure;
+    cursor: pointer;
+}
+
+.box1 img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.about {
+    text-align: center;
+    padding: 60px 40px;
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.contact {
+    text-align: center;
+    background-color: black;
+    color: aliceblue;
+    padding: 40px 20px;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+.form-container{
+    width:40%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px gray;
+}
+
+.form-container h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-container label{
+    display:block;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.form-container input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+}
+
+.error{
+    color:red;
+    font-size:14px;
+}
+
+.form-container button{
+    width:100%;
+    margin-top:20px;
+}
